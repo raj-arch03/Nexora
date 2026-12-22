@@ -1,0 +1,27 @@
+# Pinned M1 backend dependencies (keep in sync with pyproject.toml)
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+SQLAlchemy==2.0.36
+alembic==1.14.0
+psycopg[binary]==3.2.3
+python-dotenv==1.0.1
+
+# P09 forecasting stack (BSD-3-Clause; scipy pinned <1.16 for statsmodels 0.14.4 fmin_l_bfgs_b)
+numpy==2.1.3
+pandas==2.2.3
+scipy==1.14.1
+statsmodels==0.14.4
+
+# AI03b document extraction, lexical BM25, pgvector SQLAlchemy, synthetic PDFs
+pdfplumber==0.11.4
+rank-bm25==0.2.2
+pgvector==0.3.6
+reportlab==4.2.5
+
+# Dev / test / lint (also listed in pyproject.toml [dev])
+pytest==8.3.4
+httpx==0.28.1
+ruff==0.8.4
+mypy==1.14.0

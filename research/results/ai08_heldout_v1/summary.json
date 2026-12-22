@@ -1,0 +1,312 @@
+{
+  "run_id": "ai08_heldout_v1",
+  "source_fingerprint": "c570914eadc96a27",
+  "config": {
+    "config_version": "ai08-cfg-v1.0.0",
+    "benchmark_file": "research/benchmark/ai08_benchmark_v1.jsonl",
+    "benchmark_version": "ai08-bench-v1.0.0",
+    "dataset_version": "bluebird-v1.0.0",
+    "dataset_seed": 20261031,
+    "document_corpus_version": "bluebird-docs-v1.0.0",
+    "reference_date": "2026-10-31",
+    "llm_provider": "local_openai_compatible",
+    "llm_model": "llama3:latest",
+    "llm_digest": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1",
+    "llm_temperature": 0.0,
+    "embedding_provider": "ollama",
+    "embedding_model": "qwen3-embedding:0.6b",
+    "embedding_digest": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d",
+    "embedding_dim": 1024,
+    "retrieval_mode": "hybrid",
+    "rrf_k": 60,
+    "rag_top_k": 5,
+    "prompt_version": "grounded-v1.1.0",
+    "verifier_version": "verifier-v1.0.0",
+    "context_max_messages": 4,
+    "context_max_chars": 400,
+    "max_tool_calls": 10,
+    "request_timeout_seconds": 180,
+    "fallback_enabled": true,
+    "bootstrap_seed": 42,
+    "bootstrap_iterations": 1000,
+    "modes": {
+      "E1_BASIC": "basic_retrieval",
+      "E2_CONTEXT": "context_aware",
+      "E3_COORDINATED": "coordinated"
+    },
+    "hardware": {
+      "cpu": "AMD Ryzen 7 260 w/ Radeon 780M (8C/16T)",
+      "ram_gb": 15.3,
+      "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU (8151 MiB VRAM)",
+      "os": "Windows 11 + Docker Desktop"
+    }
+  },
+  "split": "held_out",
+  "n_cases": 42,
+  "benchmark_sha256": "4ab496dd9bc923da2eb912a04768d0bcae0195191aec5281367ccf25f3c647b3",
+  "modes": {
+    "E1_BASIC": {
+      "n_cases": 42,
+      "full_accuracy": 0.6667,
+      "model_only_accuracy": 0.6429,
+      "answerable_n": 37,
+      "incorrect_abstention_count": 9,
+      "incorrect_abstention_rate": 0.2432,
+      "unanswerable_n": 4,
+      "correct_abstention_rate": 0.75,
+      "ambiguous_n": 1,
+      "correct_clarification_rate": 1.0,
+      "precision_at_5": 0.6642,
+      "recall_at_5": 0.825,
+      "mrr": 0.7562,
+      "invalid_json_count": 5,
+      "repair_count": 5,
+      "fallback_count": 1,
+      "latency_mean_ms": 5804.2381,
+      "latency_p50_ms": 4223.0,
+      "latency_p95_ms": 10512.0,
+      "by_category": {
+        "ambiguous": {
+          "n": 2,
+          "full_accuracy": 0.5,
+          "model_only_accuracy": 0.5,
+          "fallback_count": 0
+        },
+        "cross_module": {
+          "n": 4,
+          "full_accuracy": 0.25,
+          "model_only_accuracy": 0.0,
+          "fallback_count": 1
+        },
+        "document": {
+          "n": 6,
+          "full_accuracy": 0.6667,
+          "model_only_accuracy": 0.6667,
+          "fallback_count": 0
+        },
+        "financial": {
+          "n": 6,
+          "full_accuracy": 1.0,
+          "model_only_accuracy": 1.0,
+          "fallback_count": 0
+        },
+        "forecast": {
+          "n": 4,
+          "full_accuracy": 0.5,
+          "model_only_accuracy": 0.5,
+          "fallback_count": 0
+        },
+        "inventory": {
+          "n": 6,
+          "full_accuracy": 1.0,
+          "model_only_accuracy": 1.0,
+          "fallback_count": 0
+        },
+        "missing_information": {
+          "n": 3,
+          "full_accuracy": 0.6667,
+          "model_only_accuracy": 0.6667,
+          "fallback_count": 0
+        },
+        "multi_turn": {
+          "n": 8,
+          "full_accuracy": 0.625,
+          "model_only_accuracy": 0.625,
+          "fallback_count": 0
+        },
+        "period_comparison": {
+          "n": 3,
+          "full_accuracy": 0.3333,
+          "model_only_accuracy": 0.3333,
+          "fallback_count": 0
+        }
+      }
+    },
+    "E2_CONTEXT": {
+      "n_cases": 42,
+      "full_accuracy": 0.6905,
+      "model_only_accuracy": 0.6667,
+      "answerable_n": 37,
+      "incorrect_abstention_count": 9,
+      "incorrect_abstention_rate": 0.2432,
+      "unanswerable_n": 4,
+      "correct_abstention_rate": 0.75,
+      "ambiguous_n": 1,
+      "correct_clarification_rate": 1.0,
+      "precision_at_5": 0.7042,
+      "recall_at_5": 0.8375,
+      "mrr": 0.8,
+      "invalid_json_count": 4,
+      "repair_count": 4,
+      "fallback_count": 1,
+      "latency_mean_ms": 5545.119,
+      "latency_p50_ms": 4385.0,
+      "latency_p95_ms": 9348.0,
+      "by_category": {
+        "ambiguous": {
+          "n": 2,
+          "full_accuracy": 0.5,
+          "model_only_accuracy": 0.5,
+          "fallback_count": 0
+        },
+        "cross_module": {
+          "n": 4,
+          "full_accuracy": 0.25,
+          "model_only_accuracy": 0.0,
+          "fallback_count": 1
+        },
+        "document": {
+          "n": 6,
+          "full_accuracy": 0.6667,
+          "model_only_accuracy": 0.6667,
+          "fallback_count": 0
+        },
+        "financial": {
+          "n": 6,
+          "full_accuracy": 1.0,
+          "model_only_accuracy": 1.0,
+          "fallback_count": 0
+        },
+        "forecast": {
+          "n": 4,
+          "full_accuracy": 0.5,
+          "model_only_accuracy": 0.5,
+          "fallback_count": 0
+        },
+        "inventory": {
+          "n": 6,
+          "full_accuracy": 1.0,
+          "model_only_accuracy": 1.0,
+          "fallback_count": 0
+        },
+        "missing_information": {
+          "n": 3,
+          "full_accuracy": 0.6667,
+          "model_only_accuracy": 0.6667,
+          "fallback_count": 0
+        },
+        "multi_turn": {
+          "n": 8,
+          "full_accuracy": 0.75,
+          "model_only_accuracy": 0.75,
+          "fallback_count": 0
+        },
+        "period_comparison": {
+          "n": 3,
+          "full_accuracy": 0.3333,
+          "model_only_accuracy": 0.3333,
+          "fallback_count": 0
+        }
+      }
+    },
+    "E3_COORDINATED": {
+      "n_cases": 42,
+      "full_accuracy": 0.7143,
+      "model_only_accuracy": 0.6905,
+      "answerable_n": 37,
+      "incorrect_abstention_count": 10,
+      "incorrect_abstention_rate": 0.2703,
+      "unanswerable_n": 4,
+      "correct_abstention_rate": 0.75,
+      "ambiguous_n": 1,
+      "correct_clarification_rate": 1.0,
+      "precision_at_5": 0.7204,
+      "recall_at_5": 0.8625,
+      "mrr": 0.8229,
+      "invalid_json_count": 7,
+      "repair_count": 7,
+      "fallback_count": 1,
+      "latency_mean_ms": 6107.5,
+      "latency_p50_ms": 4706.0,
+      "latency_p95_ms": 10227.0,
+      "by_category": {
+        "ambiguous": {
+          "n": 2,
+          "full_accuracy": 0.5,
+          "model_only_accuracy": 0.5,
+          "fallback_count": 0
+        },
+        "cross_module": {
+          "n": 4,
+          "full_accuracy": 0.5,
+          "model_only_accuracy": 0.25,
+          "fallback_count": 1
+        },
+        "document": {
+          "n": 6,
+          "full_accuracy": 0.6667,
+          "model_only_accuracy": 0.6667,
+          "fallback_count": 0
+        },
+        "financial": {
+          "n": 6,
+          "full_accuracy": 1.0,
+          "model_only_accuracy": 1.0,
+          "fallback_count": 0
+        },
+        "forecast": {
+          "n": 4,
+          "full_accuracy": 0.5,
+          "model_only_accuracy": 0.5,
+          "fallback_count": 0
+        },
+        "inventory": {
+          "n": 6,
+          "full_accuracy": 1.0,
+          "model_only_accuracy": 1.0,
+          "fallback_count": 0
+        },
+        "missing_information": {
+          "n": 3,
+          "full_accuracy": 0.6667,
+          "model_only_accuracy": 0.6667,
+          "fallback_count": 0
+        },
+        "multi_turn": {
+          "n": 8,
+          "full_accuracy": 0.75,
+          "model_only_accuracy": 0.75,
+          "fallback_count": 0
+        },
+        "period_comparison": {
+          "n": 3,
+          "full_accuracy": 0.3333,
+          "model_only_accuracy": 0.3333,
+          "fallback_count": 0
+        }
+      }
+    }
+  },
+  "paired_bootstrap_full_correct": {
+    "E2_minus_E1": {
+      "n_paired": 42,
+      "n_groups": 37,
+      "metric": "full_correct",
+      "diff_b_minus_a": 0.0238,
+      "ci_95_low": 0.0,
+      "ci_95_high": 0.075,
+      "iterations": 1000,
+      "seed": 42
+    },
+    "E3_minus_E2": {
+      "n_paired": 42,
+      "n_groups": 37,
+      "metric": "full_correct",
+      "diff_b_minus_a": 0.0238,
+      "ci_95_low": 0.0,
+      "ci_95_high": 0.0789,
+      "iterations": 1000,
+      "seed": 42
+    },
+    "E3_minus_E1": {
+      "n_paired": 42,
+      "n_groups": 37,
+      "metric": "full_correct",
+      "diff_b_minus_a": 0.0476,
+      "ci_95_low": 0.0,
+      "ci_95_high": 0.119,
+      "iterations": 1000,
+      "seed": 42
+    }
+  }
+}

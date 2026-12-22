@@ -1,0 +1,89 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 1853 >>
+stream
+BT
+/F2 13 Tf 1 0 0 1 54 772 Tm (Customer Returns and Refunds Policy -- Bluebird Stationers) Tj
+/F1 9 Tf 1 0 0 1 54 754 Tm (SYNTHETIC DOCUMENT -- BLUEBIRD STATIONERS (FICTIONAL DATA ONLY) | Page 1 of 2) Tj
+/F1 10 Tf 1 0 0 1 54 730 Tm (Document ID: DOC-RET-001 | Version: 1.0 | Effective Date: 2025-01-01) Tj
+/F1 10 Tf 1 0 0 1 54 716 Tm (Applies to: All Bluebird Stationers branches \(synthetic prototype policy\)) Tj
+/F2 11 Tf 1 0 0 1 54 682 Tm (1. Eligibility and Return Window) Tj
+/F1 10 Tf 1 0 0 1 54 666 Tm (Customers may return unused, resaleable stationery products within 14 calendar) Tj
+/F1 10 Tf 1 0 0 1 54 652 Tm (days of the original completed sale date, accompanied by the invoice or sale) Tj
+/F1 10 Tf 1 0 0 1 54 638 Tm (receipt reference \(for example BS-202610-R201\).) Tj
+/F1 10 Tf 1 0 0 1 54 624 Tm (Defective or damaged-on-arrival items may be reported within 7 calendar days) Tj
+/F1 10 Tf 1 0 0 1 54 610 Tm (for inspection and physical replacement or refund.) Tj
+/F2 11 Tf 1 0 0 1 54 576 Tm (2. Non-Returnable Items) Tj
+/F1 10 Tf 1 0 0 1 54 560 Tm (Opened ink bottles, custom-embossed or personalised folders \(unless faulty on) Tj
+/F1 10 Tf 1 0 0 1 54 546 Tm (arrival\), clearance items marked final sale, and partially used writing packs) Tj
+/F1 10 Tf 1 0 0 1 54 532 Tm (are ineligible for discretionary refund.) Tj
+/F2 11 Tf 1 0 0 1 54 498 Tm (3. Financial Recognition of Refunds \(fin-defs-v1\)) Tj
+/F1 10 Tf 1 0 0 1 54 482 Tm (Approved customer refunds are subtracted from net revenue on the REFUND DATE,) Tj
+/F1 10 Tf 1 0 0 1 54 468 Tm (never by editing or deleting the original completed sale record.) Tj
+/F1 10 Tf 1 0 0 1 54 454 Tm (Cancelled sales prior to fulfilment are excluded entirely from net revenue.) Tj
+/F1 10 Tf 1 0 0 1 54 440 Tm (Tax amounts are tracked separately and excluded from net revenue calculations.) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 1924 >>
+stream
+BT
+/F2 13 Tf 1 0 0 1 54 772 Tm (Customer Returns and Refunds Policy -- Accounting & Stock Rules) Tj
+/F1 9 Tf 1 0 0 1 54 754 Tm (SYNTHETIC DOCUMENT -- BLUEBIRD STATIONERS (FICTIONAL DATA ONLY) | Page 2 of 2) Tj
+/F1 10 Tf 1 0 0 1 54 730 Tm (Document ID: DOC-RET-001 | Version: 1.0 | Section 4 to Section 6) Tj
+/F2 11 Tf 1 0 0 1 54 696 Tm (4. Physical Stock Returns vs Billed Quantities \(inv-defs-v1\)) Tj
+/F1 10 Tf 1 0 0 1 54 680 Tm (Saleable returned units are recorded back into stock using an append-only) Tj
+/F1 10 Tf 1 0 0 1 54 666 Tm (customer_return movement in the stock_movements ledger. Historical sale) Tj
+/F1 10 Tf 1 0 0 1 54 652 Tm (issue movements are never modified.) Tj
+/F1 10 Tf 1 0 0 1 54 638 Tm (Example: replacement or return movement RET-2026-012 explains why physical) Tj
+/F1 10 Tf 1 0 0 1 54 624 Tm (stock movement totals can legitimately differ from billed sale quantities) Tj
+/F1 10 Tf 1 0 0 1 54 610 Tm (\(for example BB-STP-007 during prototype reconciliation checks\).) Tj
+/F2 11 Tf 1 0 0 1 54 576 Tm (5. Damaged Returns and Approval Thresholds) Tj
+/F1 10 Tf 1 0 0 1 54 560 Tm (Damaged goods that cannot be resold are written off via a separate signed) Tj
+/F1 10 Tf 1 0 0 1 54 546 Tm (adjustment movement rather than restored to saleable stock.) Tj
+/F1 10 Tf 1 0 0 1 54 532 Tm (- Refunds up to INR 2,500.00: Store Manager approval.) Tj
+/F1 10 Tf 1 0 0 1 54 518 Tm (- Refunds from INR 2,500.01 to INR 15,000.00: Operations Manager approval.) Tj
+/F1 10 Tf 1 0 0 1 54 504 Tm (- Refunds above INR 15,000.00: Business Owner written approval required.) Tj
+/F2 11 Tf 1 0 0 1 54 470 Tm (6. Processing Timelines) Tj
+/F1 10 Tf 1 0 0 1 54 454 Tm (Approved refunds are issued back via the original payment method within) Tj
+/F1 10 Tf 1 0 0 1 54 440 Tm (5 business days of physical inspection. In this prototype, no real bank) Tj
+/F1 10 Tf 1 0 0 1 54 426 Tm (refund or payment gateway call is performed.) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000272 00000 n 
+0000002177 00000 n 
+0000002313 00000 n 
+0000004289 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+4425
+%%EOF

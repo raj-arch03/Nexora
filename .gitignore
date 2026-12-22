@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+
+# Environment and secrets (NEVER commit real values)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local databases / object storage / backups
+postgres_data/
+redis_data/
+minio_data/
+backups/
+*.dump
+*.sql.gz
+
+# Generated synthetic data & logs
+data/synthetic/generated/
+*.log
+logs/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+.idea/
+
+# Exclude all Markdown files from Git (kept locally on disk)
+*.md
+*.markdown
+*.MD
+*.MARKDOWN
+
+# Local handoff archives
+nexora-handoff.zip

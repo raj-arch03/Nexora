@@ -1,0 +1,93 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 2313 >>
+stream
+BT
+/F2 13 Tf 1 0 0 1 54 772 Tm (Supplier Supply Agreement -- PaperWorld \(SUP-01\)) Tj
+/F1 9 Tf 1 0 0 1 54 754 Tm (SYNTHETIC DOCUMENT -- BLUEBIRD STATIONERS (FICTIONAL DATA ONLY) | Page 1 of 2) Tj
+/F1 10 Tf 1 0 0 1 54 730 Tm (Document ID: DOC-SUP-001 | Version: 1.0 | Effective Date: 2025-01-01) Tj
+/F1 10 Tf 1 0 0 1 54 716 Tm (Supplier Code: SUP-01 | Legal Name \(Fictional\): PaperWorld, Kolkata) Tj
+/F1 10 Tf 1 0 0 1 54 702 Tm (Buyer \(Fictional\): Bluebird Stationers \(INR currency, Asia/Kolkata timezone\)) Tj
+/F2 11 Tf 1 0 0 1 54 668 Tm (1. Scope and Covered Products) Tj
+/F1 10 Tf 1 0 0 1 54 652 Tm (This fictional supply agreement governs wholesale stationery replenishment) Tj
+/F1 10 Tf 1 0 0 1 54 638 Tm (supplied by PaperWorld \(SUP-01, Kolkata\) to Bluebird Stationers, including) Tj
+/F1 10 Tf 1 0 0 1 54 624 Tm (flagship writing instruments \(such as BB-PEN-001 Blue Gel Pen Pack\) and) Tj
+/F1 10 Tf 1 0 0 1 54 610 Tm (paper stationery SKUs.) Tj
+/F2 11 Tf 1 0 0 1 54 576 Tm (2. Payment Terms and Early Settlement) Tj
+/F1 10 Tf 1 0 0 1 54 560 Tm (Standard payment terms under this agreement are Net 30 days from receipt of) Tj
+/F1 10 Tf 1 0 0 1 54 546 Tm (a valid supplier invoice and matching delivery note.) Tj
+/F1 10 Tf 1 0 0 1 54 532 Tm (- Early-settlement discount: 1% discount applies if full invoice settlement) Tj
+/F1 10 Tf 1 0 0 1 54 518 Tm (is received within 10 calendar days of invoice date.) Tj
+/F1 10 Tf 1 0 0 1 54 504 Tm (- Late-payment fee: 1.5% simple interest per month may apply on overdue) Tj
+/F1 10 Tf 1 0 0 1 54 490 Tm (balances remaining unpaid after a 5-day grace period beyond day 30.) Tj
+/F1 10 Tf 1 0 0 1 54 476 Tm (- All payments must be settled in Indian Rupees \(INR\) only.) Tj
+/F1 10 Tf 1 0 0 1 54 462 Tm (- Disputed line items must be notified in writing within 7 days of delivery.) Tj
+/F2 11 Tf 1 0 0 1 54 428 Tm (3. Purchase Order Reference and Invoicing) Tj
+/F1 10 Tf 1 0 0 1 54 412 Tm (Every supplier invoice must cite the approved Bluebird purchase order number,) Tj
+/F1 10 Tf 1 0 0 1 54 398 Tm (SKU codes, delivered quantities, and unit prices excluding GST.) Tj
+/F1 10 Tf 1 0 0 1 54 384 Tm (Partial deliveries are invoiced strictly for quantities physically received) Tj
+/F1 10 Tf 1 0 0 1 54 370 Tm (and logged as purchase_receipt movements in SupplyIQ.) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 1877 >>
+stream
+BT
+/F2 13 Tf 1 0 0 1 54 772 Tm (Supplier Supply Agreement -- PaperWorld \(SUP-01\) \(Continued\)) Tj
+/F1 9 Tf 1 0 0 1 54 754 Tm (SYNTHETIC DOCUMENT -- BLUEBIRD STATIONERS (FICTIONAL DATA ONLY) | Page 2 of 2) Tj
+/F1 10 Tf 1 0 0 1 54 730 Tm (Document ID: DOC-SUP-001 | Version: 1.0 | Section 4 to Section 6) Tj
+/F2 11 Tf 1 0 0 1 54 696 Tm (4. Delivery, Lead Time, and Quality Inspection) Tj
+/F1 10 Tf 1 0 0 1 54 680 Tm (Target dispatch lead time from confirmed purchase order is 5 business days.) Tj
+/F1 10 Tf 1 0 0 1 54 666 Tm (Damaged cartons or short-shipped units must be noted on the delivery note) Tj
+/F1 10 Tf 1 0 0 1 54 652 Tm (at receiving time so finance can complete three-way matching accurately.) Tj
+/F1 10 Tf 1 0 0 1 54 638 Tm (Where a unit cost is missing from the supplier delivery document, stock is) Tj
+/F1 10 Tf 1 0 0 1 54 624 Tm (flagged incomplete rather than recorded at INR 0.00.) Tj
+/F2 11 Tf 1 0 0 1 54 590 Tm (5. Banking Details and Security Exclusion) Tj
+/F1 10 Tf 1 0 0 1 54 574 Tm (This synthetic agreement intentionally omits supplier bank account numbers,) Tj
+/F1 10 Tf 1 0 0 1 54 560 Tm (IFSC codes, UPI handles, and beneficiary account credentials.) Tj
+/F1 10 Tf 1 0 0 1 54 546 Tm (No supplier banking details are stored in Nexora documents or PostgreSQL) Tj
+/F1 10 Tf 1 0 0 1 54 532 Tm (tables. Authorised finance staff must verify beneficiary details through) Tj
+/F1 10 Tf 1 0 0 1 54 518 Tm (offline supplier onboarding records before initiating any real payment.) Tj
+/F2 11 Tf 1 0 0 1 54 484 Tm (6. Term, Review, and Reference Note) Tj
+/F1 10 Tf 1 0 0 1 54 468 Tm (Initial term runs from 2025-01-01 through 2026-12-31, subject to annual) Tj
+/F1 10 Tf 1 0 0 1 54 454 Tm (price review. All terms in this PDF are synthetic demonstration data for) Tj
+/F1 10 Tf 1 0 0 1 54 440 Tm (Bluebird Stationers \(prototype reference date 2026-10-31\).) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000272 00000 n 
+0000002637 00000 n 
+0000002773 00000 n 
+0000004702 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+4838
+%%EOF

@@ -1,0 +1,53 @@
+"""Deterministic business calculation services for P05–P08 (no LLM, no floats)."""
+
+from app.services.finance import (
+    FIN_DEFS_VERSION,
+    AgingSummary,
+    CashMovementSummary,
+    OpenInvoiceRow,
+    ProfitSummary,
+    calculate_cash_movement,
+    calculate_cogs,
+    calculate_expenses,
+    calculate_payables_as_of,
+    calculate_profit_summary,
+    calculate_receivables_as_of,
+    calculate_revenue,
+    classify_aging_bucket,
+)
+from app.services.inventory import (
+    INV_DEFS_VERSION,
+    InventorySummary,
+    ProductBalanceResult,
+    calculate_inventory_valuation,
+    calculate_stock_balances,
+    classify_product_status,
+    inventory_aging_bucket,
+    rebuild_stock_balances,
+    replay_product_ledger,
+)
+
+__all__ = [
+    "FIN_DEFS_VERSION",
+    "INV_DEFS_VERSION",
+    "AgingSummary",
+    "CashMovementSummary",
+    "InventorySummary",
+    "OpenInvoiceRow",
+    "ProductBalanceResult",
+    "ProfitSummary",
+    "calculate_cash_movement",
+    "calculate_cogs",
+    "calculate_expenses",
+    "calculate_inventory_valuation",
+    "calculate_payables_as_of",
+    "calculate_profit_summary",
+    "calculate_receivables_as_of",
+    "calculate_revenue",
+    "calculate_stock_balances",
+    "classify_aging_bucket",
+    "classify_product_status",
+    "inventory_aging_bucket",
+    "rebuild_stock_balances",
+    "replay_product_ledger",
+]

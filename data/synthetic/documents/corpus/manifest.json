@@ -1,0 +1,74 @@
+{
+  "corpus_version": "bluebird-docs-v1.0.0",
+  "organisation_slug": "bluebird-stationers",
+  "synthetic_only": true,
+  "document_count": 6,
+  "documents": [
+    {
+      "doc_code": "DOC-SUP-001",
+      "filename": "01_supplier_agreement_paperworld_sup01.pdf",
+      "title": "Master Supplier Agreement \u2014 PaperWorld (SUP-01)",
+      "doc_type": "supplier_agreement",
+      "version": "1.0",
+      "effective_date": "2026-01-15",
+      "page_count": 2,
+      "format": "pdf",
+      "sha256": "f1a80c3e24d2fb92415f3ac876e67209795ddc49a51a8cc44abae9744233d1a6"
+    },
+    {
+      "doc_code": "DOC-FIN-002",
+      "filename": "02_supplier_payment_terms_bluebird.pdf",
+      "title": "Bluebird Stationers Supplier Payment Terms Policy",
+      "doc_type": "payment_terms",
+      "version": "1.0",
+      "effective_date": "2026-04-01",
+      "page_count": 2,
+      "format": "pdf",
+      "sha256": "98aceadaefc0098c50f74a166781190bd54399e3f0194b07fb6730a2a8df0e65"
+    },
+    {
+      "doc_code": "DOC-GOV-003",
+      "filename": "03_purchasing_approval_policy.pdf",
+      "title": "Purchasing Approval and Procurement Governance Policy",
+      "doc_type": "purchasing_policy",
+      "version": "1.0",
+      "effective_date": "2026-05-01",
+      "page_count": 2,
+      "format": "pdf",
+      "sha256": "438da0a1786fcf06749342125a742cb66510c16c51797ac582d864b1da59b4f0"
+    },
+    {
+      "doc_code": "DOC-INV-004",
+      "filename": "04_inventory_handling_policy.pdf",
+      "title": "Inventory Handling, Costing, and Ageing Policy (inv-defs-v1)",
+      "doc_type": "inventory_policy",
+      "version": "1.0",
+      "effective_date": "2026-06-01",
+      "page_count": 2,
+      "format": "pdf",
+      "sha256": "b48a42f894db9681d7267e04bca67dc09b80feeb598c0e6f0f66338f5d0f04d9"
+    },
+    {
+      "doc_code": "DOC-RET-005",
+      "filename": "05_returns_and_refunds_policy.pdf",
+      "title": "Customer Returns, Replacements, and Refunds Policy (fin-defs-v1)",
+      "doc_type": "returns_policy",
+      "version": "1.0",
+      "effective_date": "2026-07-01",
+      "page_count": 2,
+      "format": "pdf",
+      "sha256": "24bb37f7b414aec042c3968cc25ac3c245c5e9165198dfbf5a9185cbe9bfbd30"
+    },
+    {
+      "doc_code": "DOC-RPT-006",
+      "filename": "06_monthly_business_report_oct2026.md",
+      "title": "Monthly Business Report \u2014 October 2026 (Synthetic)",
+      "doc_type": "monthly_report",
+      "version": "1.0",
+      "effective_date": "2026-10-31",
+      "page_count": 1,
+      "format": "markdown",
+      "sha256": "cab8ce96db9a2567078a1b79c4223c46534e0ab662747bdc7f79013476b83ecf"
+    }
+  ]
+}

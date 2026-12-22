@@ -1,0 +1,40 @@
+{
+  "config_version": "ai08-cfg-v1.0.0",
+  "benchmark_file": "research/benchmark/ai08_benchmark_v1.jsonl",
+  "benchmark_version": "ai08-bench-v1.0.0",
+  "dataset_version": "bluebird-v1.0.0",
+  "dataset_seed": 20261031,
+  "document_corpus_version": "bluebird-docs-v1.0.0",
+  "reference_date": "2026-10-31",
+  "llm_provider": "local_openai_compatible",
+  "llm_model": "llama3:latest",
+  "llm_digest": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1",
+  "llm_temperature": 0.0,
+  "embedding_provider": "ollama",
+  "embedding_model": "qwen3-embedding:0.6b",
+  "embedding_digest": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d",
+  "embedding_dim": 1024,
+  "retrieval_mode": "hybrid",
+  "rrf_k": 60,
+  "rag_top_k": 5,
+  "prompt_version": "grounded-v1.1.0",
+  "verifier_version": "verifier-v1.0.0",
+  "context_max_messages": 4,
+  "context_max_chars": 400,
+  "max_tool_calls": 10,
+  "request_timeout_seconds": 180,
+  "fallback_enabled": true,
+  "bootstrap_seed": 42,
+  "bootstrap_iterations": 1000,
+  "modes": {
+    "E1_BASIC": "basic_retrieval",
+    "E2_CONTEXT": "context_aware",
+    "E3_COORDINATED": "coordinated"
+  },
+  "hardware": {
+    "cpu": "AMD Ryzen 7 260 w/ Radeon 780M (8C/16T)",
+    "ram_gb": 15.3,
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU (8151 MiB VRAM)",
+    "os": "Windows 11 + Docker Desktop"
+  }
+}

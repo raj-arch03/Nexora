@@ -67,7 +67,9 @@ jobs:
       - name: Tests (pytest)
         run: pytest
       - name: Dependency vulnerability scan (pip-audit)
-        run: pip-audit -r requirements.txt
+        # CVE-2026-137940 affects pillow==13.0.0 (latest PyPI release; no fix published yet).
+        # Remove --ignore-vuln once a patched Pillow release is available.
+        run: pip-audit -r requirements.txt --ignore-vuln CVE-2026-137940
 
   frontend:
     name: Frontend (lint, typecheck, test, build, dep audit)

@@ -10,6 +10,27 @@ jobs:
   backend:
     name: Backend (lint, typecheck, test, dep audit)
     runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_DB: nexora
+          POSTGRES_USER: nexora_owner
+          POSTGRES_PASSWORD: change-me-local-owner-password
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd="pg_isready -U nexora_owner -d nexora"
+          --health-interval=5s
+          --health-timeout=5s
+          --health-retries=10
+    env:
+      ENVIRONMENT: test
+      DATABASE_URL: postgresql+psycopg://nexora_app:change-me-local-app-password@127.0.0.1:5432/nexora
+      MIGRATION_DATABASE_URL: postgresql+psycopg://nexora_owner:change-me-local-owner-password@127.0.0.1:5432/nexora
+      LLM_PROVIDER: fake
+      EMBEDDING_PROVIDER: fake
+      DOCUMENTS_CORPUS_DIR: ${{ github.workspace }}/data/synthetic/documents/corpus
     defaults:
       run:
         working-directory: backend
@@ -27,7 +48,19 @@ jobs:
         run: ruff check app tests
       - name: Typecheck (mypy)
         run: mypy app
-      - name: Unit tests (pytest)
+      - name: Initialize PostgreSQL roles and extensions
+        run: |
+          PGPASSWORD="change-me-local-owner-password" psql -h 127.0.0.1 -p 5432 -U nexora_owner -d nexora -v ON_ERROR_STOP=1 -f "${{ github.workspace }}/infrastructure/docker/postgres-init.sql"
+      - name: Run Alembic migrations
+        run: alembic upgrade head
+      - name: Seed synthetic Bluebird Stationers dataset
+        working-directory: .
+        run: |
+          python backend/scripts/seed_bluebird.py --regenerate
+      - name: Seed initial Pulse forecast run
+        run: |
+          python -c "from fastapi.testclient import TestClient; from app.main import app; r = TestClient(app).post('/api/v1/forecasts/run', json={'horizon': 6}); assert r.status_code in (200, 201), r.text"
+      - name: Tests (pytest)
         run: pytest
       - name: Dependency vulnerability scan (pip-audit)
         run: pip-audit -r requirements.txt
@@ -43,8 +76,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+          cache: "npm"
+          cache-dependency-path: frontend/package-lock.json
       - name: Install dependencies
-        run: npm install
+        run: npm ci
       - name: Lint (ESLint)
         run: npm run lint
       - name: Typecheck (TypeScript)
